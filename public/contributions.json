@@ -6,45 +6,6 @@
         {
           "color": "#ebedf0",
           "contributionCount": 0,
-          "date": "2025-12-14"
-        },
-        {
-          "color": "#ebedf0",
-          "contributionCount": 0,
-          "date": "2025-12-15"
-        },
-        {
-          "color": "#9be9a8",
-          "contributionCount": 2,
-          "date": "2025-12-16"
-        },
-        {
-          "color": "#ebedf0",
-          "contributionCount": 0,
-          "date": "2025-12-17"
-        },
-        {
-          "color": "#9be9a8",
-          "contributionCount": 1,
-          "date": "2025-12-18"
-        },
-        {
-          "color": "#9be9a8",
-          "contributionCount": 1,
-          "date": "2025-12-19"
-        },
-        {
-          "color": "#ebedf0",
-          "contributionCount": 0,
-          "date": "2025-12-20"
-        }
-      ]
-    },
-    {
-      "contributionDays": [
-        {
-          "color": "#ebedf0",
-          "contributionCount": 0,
           "date": "2025-12-21"
         },
         {
@@ -2065,6 +2026,15 @@
           "color": "#ebedf0",
           "contributionCount": 0,
           "date": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "contributionDays": [
+        {
+          "color": "#ebedf0",
+          "contributionCount": 0,
+          "date": "2026-12-20"
         }
       ]
     }
